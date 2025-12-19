@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Sagar <span>Mishra</span></div>
+
+      <nav class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </nav>
+
+      <div class="hamburger">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <button>Hire Me</button>
+      <div class="dark-mode-toggle">
+        <i class="fa-solid fa-moon" id="darkModeIcon"></i>
+      </div>
+    </header>
+
+    <!-- Home Section -->
+    <div class="home">
+      <div class="left">
+        <img src="sagar.png" alt="" />
+        <button class="view">View About</button>
+      </div>
+      <div class="right">
+        <h1>Hello,I'am</h1>
+        <h2>Sagar Satyarthi Mishra</h2>
+        <h3>Java Developer</h3>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque qui
+          iure dolores officiis atque molestiae a eveniet pariatur nobis ipsa
+          dolor incidunt fugit, porro sint quos tenetur, molestias recusandae
+          totam.
+        </p>
+        <div class="social-media">
+          <li><i class="fa-brands fa-facebook-f"></i></li>
+          <li><i class="fa-brands fa-instagram"></i></li>
+          <li><i class="fa-brands fa-linkedin-in"></i></li>
+          <li><i class="fa-brands fa-youtube"></i></li>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <div class="about-left">
+          <img src="sagar.png" alt="About Me" />
+        </div>
+
+        <div class="about-right">
+          <h2>About <span>Me</span></h2>
+          <h3>Java Developer & Web Enthusiast</h3>
+          <p>
+            I am a passionate Java Developer with a strong interest in building
+            modern, responsive, and user-friendly applications. I love learning
+            new technologies and improving my skills every day.
+          </p>
+
+          <div class="about-info">
+            <div>
+              <h4>Experience</h4>
+              <p>2+ Years</p>
+            </div>
+            <div>
+              <h4>Projects</h4>
+              <p>15+</p>
+            </div>
+            <div>
+              <h4>Clients</h4>
+              <p>10+</p>
+            </div>
+          </div>
+
+          <button class="btn">Download CV</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <h2 class="section-title">My <span>Services</span></h2>
+
+      <div class="services-container">
+        <div class="service-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Web Development</h3>
+          <p>Modern and responsive websites using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fa-brands fa-java"></i>
+          <h3>Java Development</h3>
+          <p>
+            Backend development using Java, Spring and scalable architectures.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class="fa-solid fa-database"></i>
+          <h3>Database Design</h3>
+          <p>Efficient database structures with MySQL & PostgreSQL.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <h2 class="section-title">My <span>Skills</span></h2>
+
+      <div class="skills-container">
+        <div class="skill">
+          <h3>HTML</h3>
+          <div class="progress-bar">
+            <span style="width: 95%"></span>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h3>CSS</h3>
+          <div class="progress-bar">
+            <span style="width: 90%"></span>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h3>JavaScript</h3>
+          <div class="progress-bar">
+            <span style="width: 80%"></span>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h3>Java</h3>
+          <div class="progress-bar">
+            <span style="width: 85%"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+      <h2 class="section-title">My <span>Portfolio</span></h2>
+
+      <div class="portfolio-container">
+        <div class="portfolio-card">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+            alt=""
+          />
+          <div class="portfolio-overlay">
+            <h3>Web Project</h3>
+            <p>Modern responsive website</p>
+            <a href="#">View Project</a>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <img
+            src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+            alt=""
+          />
+          <div class="portfolio-overlay">
+            <h3>Java Application</h3>
+            <p>Backend & logic project</p>
+            <a href="#">View Project</a>
+          </div>
+        </div>
+
+        <div class="portfolio-card">
+          <img
+            src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8"
+            alt=""
+          />
+          <div class="portfolio-overlay">
+            <h3>UI Design</h3>
+            <p>Clean & modern UI</p>
+            <a href="#">View Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+      <h2 class="section-title">My <span>Experience</span></h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Java Developer</h3>
+            <span>2023 - Present</span>
+            <p>
+              Developing backend systems and applications using Java and Spring.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Web Developer</h3>
+            <span>2022 - 2023</span>
+            <p>Building modern websites using HTML, CSS and JavaScript.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Computer Science Student</h3>
+            <span>2021 - 2022</span>
+            <p>Learning programming fundamentals and software development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Let's Talk</h3>
+          <p>
+            If you have a project or just want to say hi, feel free to contact
+            me.
+          </p>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>davidrusu556@gmail.com</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Italia</span>
+          </div>
+        </div>
+
+        <form
+          class="contact-form"
+          action="mailto:sagar@email.com"
+          method="POST"
+          enctype="text/plain"
+        >
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <h2>David <span>Rusu</span></h2>
+          <p>
+            Passionate Java & Web Developer building modern and scalable
+            applications.
+          </p>
+        </div>
+
+        <div class="footer-center">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-right">
+          <h3>Follow Me</h3>
+          <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 David Rusu. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+  </body>
+</html>
